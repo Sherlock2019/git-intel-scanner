@@ -1,14 +1,13 @@
 #!/usr/bin/env bash
-# Genestack Intelligence Suite - Quick Start Script
+# Git Intelligence Scanner - Quick Start Script
 # One-command setup and launch
 
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-ROOT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 
 echo "🧬=========================================================="
-echo "       Genestack Intelligence Suite - Quick Start"
+echo "       Git Intelligence Scanner - Quick Start"
 echo "==========================================================🧬"
 echo ""
 
@@ -26,5 +25,4 @@ fi
 # Start the dashboard
 echo "🚀 Starting dashboard..."
 echo ""
-cd "$ROOT_DIR"
-exec "$ROOT_DIR/start.sh"
+exec "$SCRIPT_DIR/start.sh"
